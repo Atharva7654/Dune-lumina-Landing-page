@@ -69,12 +69,12 @@ export default function ProductPreview() {
 
           {/* Right: Floating UI mockup */}
           <motion.div
-            style={{ scale }}
+            style={{ scale, willChange: 'transform' }}
             className="relative h-[500px] lg:h-[600px]"
           >
             {/* Main panel */}
             <motion.div
-              style={{ y: y1, rotate }}
+              style={{ y: y1, rotate, translateZ: 0, willChange: 'transform' }}
               className="absolute top-0 right-0 w-[90%] glass-card glass-card-glow rounded-2xl p-6"
             >
               <div className="flex items-center justify-between mb-6">
@@ -105,6 +105,7 @@ export default function ProductPreview() {
                       viewport={{ once: true }}
                       transition={{ duration: 0.8, delay: 0.3 + i * 0.05, ease: [0.16, 1, 0.3, 1] }}
                       className="flex-1 rounded-t-sm bg-gradient-to-t from-gold-700/40 to-gold-warm/60"
+                      style={{ willChange: 'height' }}
                     />
                   ))}
                 </div>
@@ -133,7 +134,7 @@ export default function ProductPreview() {
 
             {/* Floating side panel */}
             <motion.div
-              style={{ y: y2 }}
+              style={{ y: y2, translateZ: 0, willChange: 'transform' }}
               className="absolute bottom-8 left-0 w-[55%] glass-card rounded-2xl p-5"
             >
               <div className="text-xs font-medium text-white mb-3">Recent Activity</div>

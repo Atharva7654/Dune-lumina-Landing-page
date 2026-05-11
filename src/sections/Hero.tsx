@@ -18,6 +18,7 @@ export default function Hero() {
         muted
         playsInline
         className="absolute inset-0 w-full h-full object-cover opacity-60"
+        style={{ willChange: 'opacity' }}
       >
         <source src="/hero video.mp4" type="video/mp4" />
         Your browser does not support the video tag.
@@ -63,7 +64,7 @@ export default function Hero() {
             >
               <a
                 href="#"
-                className="inline-flex items-center px-7 py-3 text-sm font-medium text-black bg-white rounded-full hover:bg-white/90 transition-all duration-300 hover:shadow-[0_0_30px_rgba(255,255,255,0.1)]"
+                className="inline-flex items-center px-7 py-3 text-sm font-medium text-black bg-white rounded-full hover:bg-white/90 transition-[background-color,shadow] duration-300 hover:shadow-[0_0_30px_rgba(255,255,255,0.1)]"
               >
                 Get Started
               </a>

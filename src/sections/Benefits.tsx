@@ -76,6 +76,7 @@ export default function Benefits() {
                           <motion.div
                             animate={{ rotate: 360 }}
                             transition={{ duration: 2, repeat: Infinity, ease: 'linear' }}
+                            style={{ willChange: 'transform' }}
                           >
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" className="text-gold-warm">
                               <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m12.72 12.72l2.83 2.83M2 12h4m12 0h2M4.93 19.78l2.83-2.83M18.36 5.64l1.42-1.42" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
@@ -101,6 +102,7 @@ export default function Benefits() {
                     viewport={{ once: true }}
                     transition={{ duration: 2, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
                     className="h-full bg-gradient-to-r from-gold-700 to-gold-warm rounded-full"
+                    style={{ willChange: 'width' }}
                   />
                 </div>
               </div>
